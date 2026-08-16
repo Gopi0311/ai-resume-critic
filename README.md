@@ -214,4 +214,4 @@ once you add your own `GEMINI_API_KEY`.
 
 ## 👤 Author
 
-Built by Gopi — first-year CSE student, VVIT, exploring AI product engineering.
+Built by Gopi — Third-year CSE student, VVIT, exploring AI product engineering.
