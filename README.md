@@ -107,7 +107,7 @@ streamlit run app.py
    ```
 4. Deploy. 🎉
 
-**Live app:** _placeholder — add your deployed URL here._
+**Live app:** https://resume-critic-ai.streamlit.app/Resume_Analyzer
 
 ## 📁 Project Structure
 
