@@ -1,0 +1,31 @@
+# Secrets — never commit real credentials
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# SQLite database (local dev data, added in Phase 7)
+database/*.db
+*.db
+
+# Streamlit
+.streamlit/cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Generated reports (added in Phase 8)
+*.pdf
+!docs/**/*.pdf
+.env
+apikey.txt
+__pycache__/
+*.pyc
+.venv/
